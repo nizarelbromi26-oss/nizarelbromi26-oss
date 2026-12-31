@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**nizarelbromi26-oss/nizarelbromi26-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Nizar 👋
 
-Here are some ideas to get you started:
+### Computer Science Student | Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 First-year student at EMSI, Morocco.
+
+💻 Currently learning programming with C.
+
+### About Me
+
+I'm a Computer Science student passionate about technology and software development.
+
+I'm building my programming skills step by step and documenting my learning journey through practical projects.
+
+### Currently Learning
+
+- C Programming
+- Algorithms and Problem Solving
+- Programming Fundamentals
+
+### My Goals
+
+- Improve my programming skills.
+- Build practical projects.
+- Learn new technologies.
+- Track my progress throughout my 5 years at EMSI.
+- Build a professional developer portfolio.
+
+### My Development Journey
+
+📍 2026 - 2027 | First Year – Building the Foundations
+
+More projects and progress coming soon!
+
+---
+
+⭐ Thanks for visiting my profile!
